@@ -4,7 +4,7 @@ import { spawn } from 'node:child_process'; import fs from 'node:fs'; import os 
 const [exe, shots] = process.argv.slice(2); fs.mkdirSync(shots, { recursive: true }); const tag = process.platform; const data = fs.mkdtempSync(path.join(os.tmpdir(), 'htm-'));
 const wait = ms => new Promise(r => setTimeout(r, ms)); let bad = 0; const ok = (name, v, more = '') => { console.log(`${v ? 'ok  ' : 'FAIL'} ${name} ${more}`); if (!v) bad++; };
 async function run(port) {
-  const p = spawn(exe, [`--remote-debugging-port=${port}`, `--user-data-dir=${data}`, '--use-angle=swiftshader', '--ignore-gpu-blocklist', ...(process.env.APP_ARGS || '').split(' ').filter(Boolean)], { stdio: ['ignore', 'inherit', 'inherit'] });
+  const p = spawn(exe, [`--remote-debugging-port=${port}`, `--user-data-dir=${data}`, ...(process.platform === 'darwin' ? [] : ['--use-angle=swiftshader']), '--ignore-gpu-blocklist', ...(process.env.APP_ARGS || '').split(' ').filter(Boolean)], { stdio: ['ignore', 'inherit', 'inherit'] });
   const gone = new Promise(r => p.on('exit', c => r(c))); let page = null;
   for (let i = 0; i < 90 && !page; i++) { await wait(1000); try { page = (await (await fetch(`http://127.0.0.1:${port}/json`)).json()).find(t => t.type === 'page'); } catch { /* still starting */ } }
   if (!page) throw Error('the app did not open a window');
