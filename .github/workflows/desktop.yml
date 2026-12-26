@@ -1,0 +1,103 @@
+name: Desktop app
+on:
+  push:
+    branches: [main]
+    paths: ['desktop/**', 'docs/index.html', '.github/workflows/desktop.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: desktop
+  cancel-in-progress: true
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: desktop
+        shell: bash
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: npm ci --no-audit --no-fund
+      - run: npm run dist
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+      - run: ls -la out
+      - name: Install it and play it (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          Start-Process -Wait -FilePath ".\out\History-Time-Machine-Windows.exe" -ArgumentList "/S"
+          $app = Get-ChildItem -Path "$env:LOCALAPPDATA\Programs" -Recurse -Filter "History Time Machine.exe" | Select-Object -First 1
+          $app.FullName
+          Test-Path "$([Environment]::GetFolderPath('Desktop'))\History Time Machine.lnk"
+          node test/check.mjs $app.FullName shots
+      - name: Install it and play it (Mac)
+        if: runner.os == 'macOS'
+        run: |
+          hdiutil attach out/History-Time-Machine-Mac.dmg -mountpoint /tmp/htm -nobrowse
+          cp -R "/tmp/htm/History Time Machine.app" /Applications/
+          codesign --verify --deep --strict --verbose=2 "/Applications/History Time Machine.app"
+          lipo -archs "/Applications/History Time Machine.app/Contents/MacOS/History Time Machine"
+          node test/check.mjs "/Applications/History Time Machine.app/Contents/MacOS/History Time Machine" shots
+      - name: Run it and play it (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          chmod +x out/History-Time-Machine-Linux.AppImage
+          xvfb-run -a -s "-screen 0 1440x900x24" node test/check.mjs "$PWD/out/History-Time-Machine-Linux.AppImage" shots
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: shots-${{ runner.os }}
+          path: desktop/shots
+      - uses: actions/upload-artifact@v7
+        with:
+          name: app-${{ runner.os }}
+          path: |
+            desktop/out/History-Time-Machine-*.exe
+            desktop/out/History-Time-Machine-*.dmg
+            desktop/out/History-Time-Machine-*.AppImage
+          if-no-files-found: error
+  pictures:
+    needs: build
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/download-artifact@v7
+        with:
+          pattern: shots-*
+          path: /tmp/shots
+          merge-multiple: true
+      - name: Keep the test pictures on their own branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan test-pictures
+          git rm -rfq .
+          cp /tmp/shots/* . && git add *.png && git commit -qm "Pictures from the desktop app test" && git push -f origin test-pictures
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/download-artifact@v7
+        with:
+          pattern: app-*
+          path: /tmp/app
+          merge-multiple: true
+      - run: |
+          V="v$(node -p "require('./desktop/package.json').version")"
+          cd /tmp/app && ls -la && sha256sum History-Time-Machine-* | tee SHA256.txt
+          gh release view "$V" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create "$V" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "History Time Machine ${V#v}" --notes "The desktop app for Windows, Mac and Linux. Instructions: https://history-timemachine.com/download/"
+          gh release upload "$V" -R "$GITHUB_REPOSITORY" --clobber History-Time-Machine-* SHA256.txt

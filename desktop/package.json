@@ -1,0 +1,95 @@
+{
+  "name": "history-time-machine",
+  "productName": "History Time Machine",
+  "version": "1.0.0",
+  "description": "A playable world history simulator on the real Earth",
+  "homepage": "https://history-timemachine.com",
+  "author": "American Business Capital Group <chairman@abc-angels.com>",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "game": "node game.mjs",
+    "start": "npm run game && electron .",
+    "dist": "npm run game && electron-builder --publish never",
+    "check": "node test/check.mjs"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "com.history-timemachine.game",
+    "productName": "History Time Machine",
+    "copyright": "Copyright 2026 American Business Capital Group",
+    "directories": {
+      "buildResources": "build",
+      "output": "out"
+    },
+    "files": [
+      "main.js",
+      "game/**"
+    ],
+    "electronLanguages": [
+      "en",
+      "en-US"
+    ],
+    "electronFuses": {
+      "runAsNode": false,
+      "enableNodeOptionsEnvironmentVariable": false,
+      "enableNodeCliInspectArguments": false,
+      "onlyLoadAppFromAsar": true
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.png",
+      "artifactName": "History-Time-Machine-Windows.exe"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "shortcutName": "History Time Machine",
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false
+    },
+    "mac": {
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "universal"
+          ]
+        }
+      ],
+      "icon": "build/icon-mac.png",
+      "category": "public.app-category.strategy-games",
+      "identity": "-",
+      "hardenedRuntime": false,
+      "artifactName": "History-Time-Machine-Mac.dmg"
+    },
+    "linux": {
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.png",
+      "category": "Game",
+      "synopsis": "Lead a people through twelve thousand years",
+      "artifactName": "History-Time-Machine-Linux.AppImage"
+    },
+    "toolsets": {
+      "appimage": "1.0.3"
+    }
+  }
+}
