@@ -1,0 +1,15 @@
+Credits
+
+- Historic borders: Cliopatria, Seshat Databank (CC BY 4.0)
+- Population: HYDE 3.3 and the UN, through Our World in Data (CC BY 4.0)
+- City sizes: Reba, Reitsma and Seto 2016, after Chandler and Modelski; the Stadestér set
+- Notable people: Pantheon 1.0, MIT Media Lab (CC BY 4.0)
+- Leaders 1950 to 2021: REIGN
+- Places and rivers: Natural Earth
+- Warheads: Federation of American Scientists
+- Heights: NOAA ETOPO
+- Climate: Köppen-Geiger, Rubel and others
+- Earth image: NASA Blue Marble
+- Income levels follow the Maddison Project
+
+Software and fonts are listed in licenses.txt. No paid art, voice or 3D generation service was used.
