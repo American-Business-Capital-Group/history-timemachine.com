@@ -1,1 +1,95 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>History Time Machine: desktop app</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0d1c42"><link rel="icon" href="/favicon.ico"><style>@font-face{font-family:Alegreya;font-weight:800;src:url(/fonts/alegreya-latin-800-normal.woff2)}@font-face{font-family:'Alegreya Sans';src:url(/fonts/alegreya-sans-latin-400-normal.woff2)}body{margin:0;min-height:100vh;display:grid;align-content:center;padding:28px;background:#0d1c42;color:#f6ead0;font:19px/1.5 'Alegreya Sans',sans-serif}h1{font:800 44px/1.05 Alegreya,Georgia,serif;margin:0 0 12px}p{max-width:34em;margin:0 0 22px}a{justify-self:start;background:#e8b04a;color:#14264f;padding:12px 22px;border-radius:3px;font-weight:700;text-decoration:none}</style></head><body><h1>The desktop app is on its way</h1><p>The Windows, Mac and Linux apps are being built now and will be downloadable here. The whole game already plays in your browser.</p><a href="/">Play now</a></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Get the desktop app: History Time Machine</title>
+<meta name="description" content="Download History Time Machine for Windows, Mac or Linux. The whole game in its own window, with no account and no internet needed.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0d1c42">
+<link rel="canonical" href="https://history-timemachine.com/download/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="Get the History Time Machine desktop app">
+<meta property="og:description" content="For Windows, Mac and Linux. No account, no internet needed.">
+<meta property="og:image" content="https://history-timemachine.com/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/fonts/alegreya-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Alegreya;font-weight:700;font-display:swap;src:url(/fonts/alegreya-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Alegreya;font-weight:800;font-display:swap;src:url(/fonts/alegreya-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Alegreya Sans';font-weight:400;font-display:swap;src:url(/fonts/alegreya-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Alegreya Sans';font-weight:700;font-display:swap;src:url(/fonts/alegreya-sans-latin-700-normal.woff2) format('woff2')}
+:root{--night:#0d1c42;--sea:#182f63;--line:#3f5d9b;--ink:#f6ead0;--soft:#b9c6e4;--gold:#e8b04a;--deep:#14264f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--night);color:var(--ink);font:400 19px/1.5 'Alegreya Sans','Trebuchet MS',sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Alegreya,Georgia,serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-weight:800;font-size:clamp(42px,6.2vw,76px)}
+h2{font-weight:700;font-size:32px}
+p{margin:0}
+a{color:inherit}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+.top{display:flex;align-items:center;gap:14px;padding:22px 0;font-weight:700}
+.top img{width:44px;height:44px;display:block}
+.top a{text-decoration:none;white-space:nowrap}
+.top .play{margin-left:auto;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:52px;align-items:center;padding:34px 0 76px}
+.hero p{max-width:31em;margin-top:20px;color:var(--soft)}
+.btn{display:inline-block;margin-top:30px;padding:15px 26px;background:var(--gold);color:var(--deep);font-weight:700;font-size:21px;line-height:1.2;text-decoration:none;border-radius:3px}
+.btn:hover{filter:brightness(1.08)}
+.hero .size{margin-top:12px;font-size:17px}
+.shot{display:block;height:auto;width:calc(100% + max(0px,(100vw - 1180px)/2));max-width:none;border-radius:4px 0 0 4px;box-shadow:0 0 0 1px var(--line),0 0 90px rgba(232,176,74,.22)}
+.files{background:var(--sea);padding:64px 0 70px}
+.os{display:grid;grid-template-columns:11rem minmax(0,1fr) auto;gap:8px 40px;padding:30px 0;border-top:1px solid var(--line)}
+.os:first-of-type{margin-top:30px}
+.os h3{font-weight:700;font-size:27px}
+.os ol{margin:0;padding-left:1.25em;max-width:38em}
+.os li+li{margin-top:7px}
+.os .need{color:var(--soft);font-size:17px;margin-top:6px}
+.get{align-self:start;padding:11px 18px;border-radius:3px;box-shadow:inset 0 0 0 1.5px var(--gold);font-weight:700;text-decoration:none;white-space:nowrap}
+.get:hover{background:var(--gold);color:var(--deep)}
+.more{padding:60px 0 40px;display:grid;grid-template-columns:1fr 1fr;gap:44px 60px}
+.more h2{font-size:27px;margin-bottom:10px}
+.more p{color:var(--soft);max-width:34em}
+footer{padding:26px 0 44px;color:var(--soft);font-size:17px}
+footer a{margin-right:22px}
+[hidden]{display:none!important}
+@media (max-width:460px){.top a:nth-child(2){font-size:17px}.top .play{font-size:17px}.top{gap:10px}.top img{width:36px;height:36px}}
+@media (max-width:860px){.hero{grid-template-columns:1fr;gap:38px;padding:14px 0 54px}.shot{width:calc(100% + 24px)}.os{grid-template-columns:1fr}.get{justify-self:start;margin-top:12px}.more{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="wrap top"><a href="/"><img src="/icon-192.png" alt=""></a><a href="/">History Time Machine</a><a class="play" href="/">Play online</a></header>
+<main>
+<section class="wrap hero">
+<div>
+<h1 id="head">History Time Machine for your computer</h1>
+<p id="lead">The whole game in its own window. It opens without the internet, saves your worlds on your computer and can fill the whole screen. It is free and needs no account.</p>
+<a class="btn" id="main" href="#files">Choose your download</a>
+<p class="size" id="size">For Windows, Mac and Linux.</p>
+</div>
+<picture><source media="(max-width:860px)" srcset="play-small.jpg"><img class="shot" src="play.jpg" width="1600" height="1000" alt="The Roman Empire in 117 CE on the game's map, with a list of things the city of Alexandria could build"></picture>
+</section>
+<section class="files" id="files"><div class="wrap">
+<h2>Pick your computer</h2>
+<div class="os" id="windows"><div><h3>Windows</h3><p class="need">Windows 10 or 11, 64-bit</p></div><ol><li>Open the downloaded file. The game installs and starts by itself.</li><li>If Windows says it protected your PC, choose “More info”, then “Run anyway”. It says this about apps whose maker is not registered with Microsoft, and this one is not yet.</li><li>Next time, use the shortcut on your desktop.</li></ol><a class="get" href="https://github.com/American-Business-Capital-Group/history-timemachine.com/releases/latest/download/History-Time-Machine-Windows.exe">Download, 115 MB</a></div>
+<div class="os" id="mac"><div><h3>Mac</h3><p class="need">Apple or Intel chip, macOS 13 or newer</p></div><ol><li>Open the downloaded file and drag the game into Applications.</li><li>Open the game. The first time, the Mac refuses, because the maker is not registered with Apple yet. Close that message.</li><li>Go to System Settings, then “Privacy &amp; Security”, scroll down and choose “Open Anyway”. You do this once.</li></ol><a class="get" href="https://github.com/American-Business-Capital-Group/history-timemachine.com/releases/latest/download/History-Time-Machine-Mac.dmg">Download, 226 MB</a></div>
+<div class="os" id="linux"><div><h3>Linux</h3><p class="need">64-bit Intel or AMD</p></div><ol><li>In the file’s properties, allow it to run as a program.</li><li>Open it. Nothing is installed.</li></ol><a class="get" href="https://github.com/American-Business-Capital-Group/history-timemachine.com/releases/latest/download/History-Time-Machine-Linux.AppImage">Download, 118 MB</a></div>
+</div></section>
+<section class="wrap more">
+<div><h2>Bring a world with you</h2><p>The app and the browser keep separate saves. To move a world, open the menu in one of them and choose “Save to a file”. In the other, choose “Saved worlds”, then “Open a save file”.</p></div>
+<div><h2>Phones, tablets and Chromebooks</h2><p>There is no app for these. Play in the browser instead. It is the same game.</p></div>
+</section>
+</main>
+<footer class="wrap"><a href="/credits.txt">Sources and credits</a><a href="/licenses.txt">Licenses</a><a href="https://github.com/American-Business-Capital-Group/history-timemachine.com/releases">All versions</a></footer>
+<script>
+(() => {
+  const u = navigator.userAgent, touch = navigator.maxTouchPoints > 1, $ = i => document.getElementById(i);
+  if (/Android|iPhone|iPad|iPod|CrOS/.test(u) || (/Macintosh/.test(u) && touch)) { $('head').textContent = 'The app is for computers'; $('lead').textContent = 'On this device, play in the browser. It is the same game, free, with no account. Open this page on a Windows, Mac or Linux computer to get the app.'; $('main').textContent = 'Play now'; $('main').href = '/'; $('size').hidden = true; return; }
+  const os = /Windows/.test(u) ? ['windows', 'Windows'] : /Macintosh/.test(u) ? ['mac', 'Mac'] : /Linux/.test(u) ? ['linux', 'Linux'] : null; if (!os) return;
+  const box = $(os[0]), get = box.querySelector('.get'); $('main').textContent = 'Download for ' + os[1]; $('main').href = get.href; $('size').textContent = get.textContent.replace('Download, ', '') + '. What to do next is just below.'; box.parentNode.insertBefore(box, box.parentNode.querySelector('.os'));
+})();
+</script>
+</body>
+</html>
