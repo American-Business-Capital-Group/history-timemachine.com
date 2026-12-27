@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>How History Time Machine works</title>
+<meta name="description" content="A full guide to History Time Machine: how a turn works, cities, knowledge, laws, rulers, other realms, war, miracles, and how strongly real history pulls.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0d1c42">
+<link rel="canonical" href="https://history-timemachine.com/how-it-works/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="How History Time Machine works">
+<meta property="og:description" content="Turns, cities, laws, rulers, war, miracles, and the pull of real history.">
+<meta property="og:image" content="https://history-timemachine.com/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/fonts/alegreya-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Alegreya;font-weight:700;font-display:swap;src:url(/fonts/alegreya-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Alegreya;font-weight:800;font-display:swap;src:url(/fonts/alegreya-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Alegreya Sans';font-weight:400;font-display:swap;src:url(/fonts/alegreya-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Alegreya Sans';font-weight:700;font-display:swap;src:url(/fonts/alegreya-sans-latin-700-normal.woff2) format('woff2')}
+:root{--night:#0d1c42;--sea:#182f63;--line:#3f5d9b;--ink:#f6ead0;--soft:#b9c6e4;--gold:#e8b04a;--deep:#14264f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--night);color:var(--ink);font:400 19px/1.55 'Alegreya Sans','Trebuchet MS',sans-serif}
+h1,h2,h3{font-family:Alegreya,Georgia,serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-weight:800;font-size:clamp(40px,5.6vw,68px)}
+h2{font-weight:700;font-size:34px;margin:0 0 14px}
+h3{font-weight:700;font-size:23px;margin:26px 0 8px}
+p{margin:0 0 14px;text-wrap:pretty}
+a{color:inherit;text-decoration-color:var(--gold);text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+.top{display:flex;align-items:center;gap:14px;padding:22px 0;font-weight:700}
+.top img{width:44px;height:44px;display:block}
+.top a{text-decoration:none;white-space:nowrap}
+.top nav{margin-left:auto;display:flex;gap:26px}
+.top nav a{text-decoration:underline;text-decoration-color:transparent}
+.top nav a:hover,.top nav [aria-current]{text-decoration-color:var(--gold)}
+.intro{padding:30px 0 54px}
+.intro p{max-width:36em;margin:20px 0 0;font-size:22px;color:var(--soft)}
+.body{display:grid;grid-template-columns:15rem minmax(0,1fr);gap:64px;align-items:start}
+.toc{position:sticky;top:24px;font-size:18px;max-height:calc(100vh - 48px);overflow:auto}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc a{display:block;padding:5px 0 5px 14px;border-left:2px solid var(--line);text-decoration:none;color:var(--soft)}
+.toc a:hover{color:var(--ink);border-color:var(--gold)}
+article section{padding-bottom:58px}
+article p,article ul,article ol.steps{max-width:41em}
+ul,ol.steps{margin:0 0 14px;padding-left:1.25em}
+li+li{margin-top:6px}
+figure{margin:24px 0 26px}
+figure img{display:block;width:100%;height:auto;border-radius:3px;box-shadow:0 0 0 1px var(--line)}
+figcaption{margin-top:9px;color:var(--soft);font-size:17px;max-width:44em}
+.scroll{overflow-x:auto;margin:16px 0 20px}
+table{border-collapse:collapse;width:100%;font-size:18px;line-height:1.4}
+th,td{text-align:left;vertical-align:top;padding:9px 18px 9px 0;border-bottom:1px solid var(--line)}
+th{font-weight:700;color:var(--gold)}
+td:first-child{font-weight:700}
+.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.btn{display:inline-block;padding:14px 24px;background:var(--gold);color:var(--deep);font-weight:700;font-size:20px;line-height:1.2;text-decoration:none;border-radius:3px}
+.btn:hover{filter:brightness(1.08)}
+.end{background:var(--sea);padding:48px 0 54px}
+.end p{color:var(--soft);max-width:36em}
+.end a+a{margin-left:20px}
+footer{padding:26px 0 44px;color:var(--soft);font-size:17px}
+footer a{margin-right:22px}
+@media (max-width:900px){.body{grid-template-columns:1fr;gap:38px}.toc{position:static;max-height:none;background:var(--sea);padding:18px 20px;border-radius:3px}.toc ol{columns:2;column-gap:20px}.toc a{border:0;padding:5px 0;break-inside:avoid}}
+@media (max-width:620px){.top{gap:10px}.top>a:nth-child(2){display:none}.top nav{gap:16px;font-size:17px}h2{font-size:30px}.toc{font-size:17px}td,th{padding-right:12px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="wrap top"><a href="/"><img src="/icon-192.png" alt="History Time Machine"></a><a href="/">History Time Machine</a><nav aria-label="Site"><a href="/how-it-works/" aria-current="page">How it works</a><a href="/download/">Desktop app</a><a href="/">Play</a></nav></header>
+<div class="wrap intro"><h1>How the game works</h1><p>You are the God of one people on the real Earth. Rulers are born, reign and die. You stay, and each turn you decide what your people do next, from the first farms to the year 2100 and past it.</p></div>
+<div class="wrap body">
+<nav class="toc" aria-label="On this page"><ol>
+<li><a href="#idea">The idea</a></li><li><a href="#start">Starting a world</a></li><li><a href="#turn">A turn, step by step</a></li><li><a href="#numbers">Your six numbers</a></li><li><a href="#knowledge">Discoveries and ideas</a></li><li><a href="#cities">Cities and land</a></li><li><a href="#laws">Laws, edicts, rulers</a></li><li><a href="#stability">Keeping the peace</a></li><li><a href="#others">Other realms</a></li><li><a href="#war">War and peace</a></li><li><a href="#miracles">Miracles</a></li><li><a href="#history">The pull of history</a></li><li><a href="#goals">Goals and endings</a></li><li><a href="#map">The map and the streets</a></li><li><a href="#tips">Good first moves</a></li><li><a href="#keys">Keys and saving</a></li><li><a href="#true">What is real</a></li>
+</ol></nav>
+<article>
+<section id="idea"><h2>The idea</h2>
+<p>History Time Machine runs a living model of the world. The map is the real Earth, split into 64,002 tiles of about 90 km each, with its true coasts, rivers, climate and minerals. Every people on it farms, trades, learns, quarrels and changes, whether you watch or not.</p>
+<p>You guide one of them. Your choices push history off its real course, and the game keeps count of how far it has drifted.</p>
+<p>It holds 475 discoveries, 283 civic ideas, 78 laws, 55 edicts, 170 buildings, 83 wonders, 142 gods and about 6,000 real rulers.</p></section>
+
+<section id="start"><h2>Starting a world</h2>
+<p>The title screen offers four ways in.</p>
+<ul><li><b>Play as a God.</b> Pick a year and a people, and lead them.</li><li><b>Play a set story.</b> One of 13 situations from history with a goal and a deadline, such as holding Constantinople until 1600 or catching up with steam in Japan.</li><li><b>Watch a world run by itself.</b> Every people is run by the computer. You can take one over at any time.</li><li><b>Travel through the real record.</b> Drag through the true borders from 3400 BCE to 2024. Stop anywhere and choose “Change history here” to start a world from that year.</li></ul>
+<figure><img src="setup.jpg" width="1200" height="750" loading="lazy" alt="The start screen, with 23 years to begin in on the left and a list of peoples and their gods on the right"><figcaption>The start screen. Any people alive in that year can be yours. You can also design your own god or found a people of your own.</figcaption></figure>
+<div class="scroll"><table><tr><th>Setting</th><th>What it changes</th></tr>
+<tr><td>Start year</td><td>23 choices, from 10,000 BCE to today. An early start is slow and open. A late one is crowded and fast.</td></tr>
+<tr><td>How hard does history pull back?</td><td>How strongly the world leans toward what really happened. See <a href="#history">the pull of history</a>.</td></tr>
+<tr><td>Rivals</td><td>Gentle, fair or harsh.</td></tr>
+<tr><td>You decide</td><td>Every turn, or big questions only.</td></tr>
+<tr><td>Years each turn</td><td>Half, normal or double.</td></tr>
+<tr><td>Nature and epidemics</td><td>Each can be off, as recorded, or worse than recorded.</td></tr></table></div></section>
+
+<section id="turn"><h2>A turn, step by step</h2>
+<p>The gold button at the bottom right always knows what comes next. Press it to go from one decision to the next, then to end the turn.</p>
+<ol class="steps"><li>The turn opens with a short report: what changed in people, gold, stability and land, and what happened.</li><li>Each decision opens on its own sheet. Every option shows what it does and how many turns it takes. The one with the gold edge is your court’s advice.</li><li>Pick an option, or press the gold button to take the advice. “Not this turn” puts it off. “Let the court decide these” hands over that kind of choice until you take it back.</li><li>When nothing else needs you, you may rest your hand on the land: a small blessing, such as warmer fields or a hint to your scholars.</li><li>Press “End turn”. The years pass, and the next report shows what your choices did.</li></ol>
+<figure><img src="study.jpg" width="1200" height="750" loading="lazy" alt="Egypt in 3000 BCE. A sheet asks what the scholars should study, with four options and the turns each takes"><figcaption>A decision in Egypt, 3000 BCE. Your numbers are at the top left, the ruler of time at the bottom, and the gold button beside it.</figcaption></figure>
+<p>The elders also set you a task now and then, such as founding a town or finishing three city projects. Do it within 28 turns and they bring a gift.</p>
+<h3>How long is a turn?</h3>
+<p>Turns are long when life changes slowly and short when it changes fast.</p>
+<div class="scroll"><table><tr><th>Period</th><th>Years in a normal turn</th></tr><tr><td>Before 4000 BCE</td><td class="n">50</td></tr><tr><td>4000 to 3000 BCE</td><td class="n">25</td></tr><tr><td>3000 to 1000 BCE</td><td class="n">10</td></tr><tr><td>1000 BCE to 1500</td><td class="n">5</td></tr><tr><td>1500 to 1700</td><td class="n">2</td></tr><tr><td>1700 to 1850</td><td class="n">1</td></tr><tr><td>After 1850</td><td class="n">Half a year</td></tr></table></div></section>
+
+<section id="numbers"><h2>Your six numbers</h2>
+<div class="scroll"><table><tr><th>Number</th><th>What it means</th></tr>
+<tr><td>People</td><td>Everyone who lives in your realm. They need food, and they grow when there is enough of it.</td></tr>
+<tr><td>Land</td><td>The tiles you hold.</td></tr>
+<tr><td>Treasury</td><td>Gold from taxes and trade. It pays for soldiers, temples, scholars, roads and relief, and can finish a project at once.</td></tr>
+<tr><td>Influence</td><td>Your standing abroad. It grows a little each turn, faster with trade routes, calm streets and a ruler who is good at diplomacy.</td></tr>
+<tr><td>Stability</td><td>How well the realm holds together. Keep it above 40%.</td></tr>
+<tr><td>Devotion</td><td>The faith your people put in you. You spend it on miracles.</td></tr></table></div></section>
+
+<section id="knowledge"><h2>Discoveries and ideas</h2>
+<p>You choose the exact discovery your scholars study and the civic idea your council takes up. Discoveries fall into eight fields, from farming and metals to medicine and war. Ideas change how people are taxed, judged, ruled and led.</p>
+<ul><li>Something your neighbours already know goes faster to learn. Being the first on Earth goes slower and brings fame.</li><li>What you do not study still reaches you in the end, only much later.</li><li>Many discoveries open new buildings. The sheet names them.</li><li>Some need a metal, a crop or an older discovery first.</li><li>From 1500 you study two discoveries at once, and from 1880 three. From 1750 you take up two ideas at once.</li></ul></section>
+
+<section id="cities"><h2>Cities and land</h2>
+<h3>What a city does</h3>
+<p>A few cities wait for your orders and ask what to build: three in the earliest ages, rising to seven after 1850. Your other towns look after themselves. A city can work on:</p>
+<ul><li><b>Buildings</b>, which stay and help for ever.</li><li><b>Wonders.</b> Only one people can finish each of the 83. If someone beats you to it, the stone goes to your next project.</li><li><b>Settlers</b>, who walk or sail to a place you choose and found a town there.</li><li><b>Merchants</b>, who open a trade route to a realm you choose. It pays every turn until war closes it. You can have up to eight.</li><li><b>Soldiers and warships.</b></li><li><b>Envoys, festivals, scholars, workshops and roads</b>, for a quick gain in influence, devotion, study, gold or control.</li></ul>
+<figure><img src="/download/play.jpg" width="1600" height="1000" loading="lazy" alt="The Roman Empire in 117 CE. A sheet asks what Alexandria should build"><figcaption>Rome in 117 CE. Alexandria can send merchants or settlers, raise the Pantheon, train soldiers or build roads.</figcaption></figure>
+<h3>Putting land to work</h3>
+<p>When a city grows, new families need work. You pick the land on the map, and what they do with it.</p>
+<div class="scroll"><table><tr><th>Use</th><th>What it adds to that city’s land</th></tr>
+<tr><td>Fields</td><td>Food capacity +5%</td></tr><tr><td>Pasture</td><td>Food capacity +3%, military quality +2%</td></tr><tr><td>Fishing harbour</td><td>Food capacity +3%, trade +3%</td></tr><tr><td>Mine</td><td>Output +5%, tax yield +2%</td></tr><tr><td>Woodland</td><td>Building speed +3%, output +2%</td></tr><tr><td>Quarry</td><td>Building speed +5%, output +1%</td></tr><tr><td>Market villages</td><td>Trade +4%, tax yield +2%</td></tr><tr><td>Shrine</td><td>Devotion +5%, contentment +2%</td></tr><tr><td>School district</td><td>Learning +5%, from about 1100</td></tr><tr><td>Factory belt</td><td>Output +7%, health −1%, from about 1770</td></tr></table></div>
+<figure><img src="grow.jpg" width="1200" height="750" loading="lazy" alt="Memphis has grown. Numbered marks on the map show five places its new families could work"><figcaption>Memphis has grown. The numbers on the map match the options on the sheet. Some places bring new land into the realm.</figcaption></figure></section>
+
+<section id="laws"><h2>Laws, edicts and rulers</h2>
+<p><b>Laws</b> are the eight pillars of your state: head of state, succession, provincial rule, taxation, labour, faith, press, and how soldiers are raised. Each choice pleases some groups and angers others, and most need certain ideas first. A reform takes a few turns to settle before you can pass the next.</p>
+<p><b>Edicts</b> are lighter. You keep two to six at a time and can swap them when the age changes.</p>
+<p><b>Rulers</b> are mortal. When one dies, you usually choose the next from a short list of names, each with skill in war, rule, diplomacy, works and learning. Where the record has a name for that year and people, the real person can appear. Leaders since 1945 carry no scores. A council of six ministers serves under the ruler.</p>
+<p><b>Taxes and spending</b> are in the Economy panel. You set how much goes to the army, temples, learning, roads and works, and relief.</p></section>
+
+<section id="stability"><h2>Keeping the peace at home</h2>
+<p>Eight groups live in your realm: nobles, clergy, merchants, artisans, peasants, soldiers, scholars and, later, industrial workers. Their mood is the largest part of stability, and the People panel shows it.</p>
+<ul><li><b>What lifts it:</b> enough food, laws that suit the strongest groups, spending on what they care about, a respected ruler, festivals.</li><li><b>What lowers it:</b> high taxes, hunger, long wars, a weak claim to rule, old habits nobody has reformed, and sheer size.</li></ul>
+<p>Low stability brings revolts, disloyal governors and coups. A large realm can break apart. If yours does, you may stay with the old capital or follow one of the new realms. When people are fed, calm and content for long enough, a golden age begins, and you choose what kind.</p></section>
+
+<section id="others"><h2>Other realms and their gods</h2>
+<p>Behind every other throne stands another god. How they feel about you runs from −100 to +100. You spend influence to change that.</p>
+<div class="scroll"><table><tr><th>Action</th><th>Influence</th><th>What it does</th></tr>
+<tr><td>Send envoys</td><td class="n">10</td><td>They think better of you.</td></tr><tr><td>Sign a trade treaty</td><td class="n">14</td><td>Goods flow both ways.</td></tr><tr><td>Hold a joint fair</td><td class="n">20</td><td>Gold for both sides.</td></tr><tr><td>Hold a joint festival</td><td class="n">20</td><td>Devotion, and calmer streets at home.</td></tr><tr><td>Turn other courts against them</td><td class="n">22</td><td>Their ruler loses standing.</td></tr><tr><td>Share learning</td><td class="n">24</td><td>Both sides study faster.</td></tr><tr><td>Win over a small realm</td><td class="n">26</td><td>Repeat until it asks for your protection.</td></tr><tr><td>Seal an alliance</td><td class="n">40</td><td>You fight side by side.</td></tr><tr><td>Invite a protected realm to join</td><td class="n">45</td><td>Its land becomes yours without a war.</td></tr></table></div>
+<figure><img src="influence.jpg" width="1200" height="750" loading="lazy" alt="Rome in 137 CE, choosing between winning over Caucasian Iberia, a trade treaty, shared learning and a joint fair"><figcaption>Spending influence as Rome. Small neighbours can be won over without a single battle.</figcaption></figure>
+<p>Realms can also found leagues for defence or trade, and in the 20th century a world council votes on trade, health, weapons, rights and the climate. Agents can steal knowledge, spread rumours or read letters abroad. If they are caught, the other side remembers.</p></section>
+
+<section id="war"><h2>War and peace</h2>
+<p>In war each army asks for orders. You see the enemy cities in reach, how many turns away they are, and your chances, from very good to very poor. You can march, dig in at a city, or leave an army to its general.</p>
+<ul><li>Numbers, weapons, spirit, supply, hills and walls all count.</li><li>Armies far from home go hungry. The “Supply reach” map view shows how far you can feed them.</li><li>You choose how your armies fight, from a firm line to a war of movement. Some styles beat others.</li><li>Long wars tire your people, and stability falls.</li><li>At the peace table you spend what you have won on terms, one by one: land, gold, disarmament, open markets, or their submission.</li></ul>
+<p>Nuclear weapons exist once the science does. Using one kills many people and turns the world against you.</p></section>
+
+<section id="miracles"><h2>Miracles</h2>
+<p>Devotion grows with your people’s faith, up to 200. Miracles cost between 30 and 70. Each god has one gift that costs 40% less.</p>
+<ul><li><b>For your people:</b> bless the harvest, send the rains, healing springs, radiance, a spark of genius, veins of gold, fair winds, the gift of fire, a prophetic dream, a divine shield, or a call for volunteers.</li><li><b>Against others:</b> smite an army, raise a storm, flood a river land, shake a city, or whisper revolt.</li></ul>
+<p>As you spend devotion over the ages, your people give you new titles, four in all. Each one is a choice of three with a lasting effect, such as Lord of harvests or Keeper of oaths.</p></section>
+
+<section id="history"><h2>The pull of history</h2>
+<p>The slider on the start screen sets how strongly the world leans toward the real record. Land you hold is always exempt.</p>
+<div class="scroll"><table><tr><th>Slider</th><th>What happens</th></tr><tr><td>Free world</td><td>Real geography and real peoples, but no script. States rise where people gather.</td></tr><tr><td>Loose</td><td>Real nations tend to appear, but nothing holds them in place.</td></tr><tr><td>Middle</td><td>The world follows the record until you, or luck, push it off course.</td></tr><tr><td>True to the record</td><td>Borders, rulers and wars replay as they happened. Your people are the exception.</td></tr></table></div>
+<p>Now and then the record knocks on your door. A war that began that year is offered to you, a land that changed hands is up for sale, or a new dynasty stands ready to take your throne. You may follow history or refuse it.</p>
+<p>Great eruptions, earthquakes, floods and plagues strike where and when they really did, unless you change that setting. The climate follows what is known of the past, and later it answers to the smoke the world puts out.</p></section>
+
+<section id="goals"><h2>Goals and endings</h2>
+<p>There is no last turn. You play for as long as you like, and set your own aim. The game offers some.</p>
+<ul><li><b>Ambitions.</b> Each new age asks what your people should reach for, such as growing by 70% or owning one of the three largest cities on Earth. Fulfil one and they keep a lasting legacy.</li><li><b>Great works.</b> Eight long goals, among them surviving 1,000 years, making a quarter of the world’s output, holding land on three continents, and being first on the Moon.</li><li><b>Set stories.</b> These end in a clear win or loss, and you can play on afterwards.</li><li><b>Standing.</b> The Realm panel gives your people a score and compares how long they have lasted with famous empires.</li></ul>
+<p>If your people are conquered or die out, you are not finished. Gods outlast their peoples. You can go to another people nearby, or only watch from then on.</p></section>
+
+<section id="map"><h2>The map and the streets</h2>
+<p>Drag to turn the Earth and scroll to come closer. Tap any land to see who lives there. The lens button colours the map in 22 ways: population, unrest, income, trade, faiths, food, epidemics, minerals, night lights and more. One of them shows the true borders of that year, and another marks every place where your world has left the record.</p>
+<figure><img src="peoples.jpg" width="1200" height="750" loading="lazy" alt="Europe, Africa and Asia in 137 CE, coloured by the people who live in each place"><figcaption>The “Peoples” view in 137 CE. Stripes mark places where an older people still lives.</figcaption></figure>
+<p>You can also walk through any town. Streets show the building style, dress and prices of that place and year, with a market, a workshop and a council hall. Ask people how they live, and issue decrees on the spot in towns of your own.</p>
+<figure><img src="talk.jpg" width="1200" height="750" loading="lazy" alt="A street in Rome, 117 CE, with a soldier answering questions"><figcaption>A street in Rome, 117 CE. People answer from the real state of your world. If bread is dear, they will say so.</figcaption></figure></section>
+
+<section id="tips"><h2>Good first moves</h2>
+<ul><li>Send settlers early, while good land near you is still empty.</li><li>Put fields to work before mines. Food decides how fast everything else grows.</li><li>Study what your neighbours already know. It takes fewer turns.</li><li>Sign trade treaties with everyone who will have you.</li><li>Keep a little gold back to finish one urgent project.</li><li>Lower taxes before stability falls under 40%.</li><li>Too much to decide? Open the menu and choose “Who decides?” to hand parts of it to the court.</li></ul></section>
+
+<section id="keys"><h2>Keys and saving</h2>
+<div class="scroll"><table><tr><th>Key</th><th>What it does</th></tr><tr><td>Enter or N</td><td>Presses the gold button</td></tr><tr><td>Space</td><td>Runs time until something needs you</td></tr><tr><td>1 to 9</td><td>Open the panels</td></tr><tr><td>L</td><td>Opens the map views</td></tr><tr><td>Arrow keys</td><td>Move the map</td></tr><tr><td>Escape</td><td>Closes what is open</td></tr><tr><td>W A S D, E</td><td>Walk and speak, on a street</td></tr></table></div>
+<p>The game saves by itself in your browser or in the desktop app. Clearing your browser’s data deletes those saves, so keep a copy of a world you care about: open the menu and choose “Save to a file”. You can open that file on any other computer.</p></section>
+
+<section id="true"><h2>What is real and what is estimated</h2>
+<ul><li><b>Measured:</b> coastlines, heights, climate, modern borders and modern populations.</li><li><b>Scholars’ estimates:</b> borders and populations before about 1800. Experts disagree about many of them.</li><li><b>Written for this game:</b> the lists of discoveries, ideas, laws, wonders and events, and most rulers before 1945. They come from general knowledge and were not checked line by line. Early dates are approximate.</li><li><b>The game’s own judgement:</b> the skill scores of historic rulers.</li><li><b>Invented:</b> where the record has no name, the game makes one up and marks that ruler “Of this timeline”.</li></ul>
+<p>Gods from many traditions appear with respect. Where a living faith does not picture God, a guardian spirit of the land stands in. All sources are listed in the <a href="/credits.txt">credits</a>.</p></section>
+</article>
+</div>
+<div class="end"><div class="wrap"><h2>Ready?</h2><p>Egypt in 3000 BCE is a gentle first world: one river, good soil and few neighbours.</p><a class="btn" href="/">Play now</a><a href="/download/">Get the desktop app</a></div></div>
+<footer class="wrap"><a href="/credits.txt">Sources and credits</a><a href="/licenses.txt">Licenses</a></footer>
+</body>
+</html>
