@@ -11,5 +11,8 @@ Credits
 - Climate: Köppen-Geiger, Rubel and others
 - Earth image: NASA Blue Marble
 - Income levels follow the Maddison Project
+- Music: scores from the Mutopia Project (public domain; Pachelbel's Canon edited by Michael Fischer v. Mollard, CC BY 4.0) and melodies published before 1929
+- Instruments: Versilian Community Sample Library and VSCO 2 Community Edition (CC0), Fluid R3 and MuseScore General sound banks (MIT)
+- Musical arrangements and new pieces were made for this game
 
 Software and fonts are listed in licenses.txt. No paid art, voice or 3D generation service was used.

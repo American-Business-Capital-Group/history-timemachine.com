@@ -28,6 +28,42 @@ Copyright (c) 2026 Arjun Barrett
 
 The same MIT terms as above apply.
 
+## Instrument recordings in the soundtrack
+
+Most instruments and drums are short extracts from the Versilian Community Sample
+Library and the VSCO 2 Community Edition by Versilian Studios (Sam Gossner, Simon
+Dalzell, Elan Hickler and others), both released under CC0 1.0. They were cut,
+tuned and compressed.
+
+Some come from two sound banks under the MIT License:
+
+Fluid (R3) GM SoundFont
+Copyright © 2000-2002, 2008 Frank Wen <getfrank@gmail.com>
+Copyright © 2008 Toby Smithe
+
+MuseScore_General
+Copyright © 2018-2021 S. Christian Collins
+Mono version of Fluid (R3) Copyright © 2014-2017 Michael Cowgill
+Temple Blocks instrument Copyright © 2002 Ethan Winer
+Drumline Cymbals Copyright © 2016 Michael Schorsch
+
+The same MIT terms as above apply.
+
+## Scores in the soundtrack
+
+Scores typeset for the Mutopia Project (https://www.mutopiaproject.org) and placed in
+the public domain (CC0 1.0) by their editors, among them Deborah Lowrey, Mike
+Blackstock, Peter Chubb, Philippe Raynaud, Stan Sanderson, Andreas Scherer, Keith
+O'Hara, Ian Bailey-Mortimer, Patrick Stanistreet, Stelios Samelis, Chris Sawer, Ralf
+Axel Gehlert, Joshua Koo, Allen Garvin, Coyau, Jeffrey Olson, Alberto Corella, Jeff
+Covey, Laurence and Ludovic Sardain, Steve Dunlop, Tobias Erbsland, Cyprien Lecourt,
+Martin Norbäck, Federico Bruni, Evin Robertson, Benjamin Bloomfield, David Wake,
+Gérard Gréco, Rune Zedeler, Magnus Lewis-Smith and Brian D. Rude.
+
+Johann Pachelbel, Canon: edited by Michael Fischer v. Mollard for the Mutopia Project,
+licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Shortened and
+arranged for this game.
+
 ## Alegreya
 
 Copyright 2011 The Alegreya Project Authors (https://github.com/huertatipografica/Alegreya) Alegreya-Italic[wght].ttf: Copyright 2011 The Alegreya Project Authors (https://github.com/huertatipografica/Alegreya)
