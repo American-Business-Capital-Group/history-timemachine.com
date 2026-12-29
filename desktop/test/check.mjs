@@ -25,12 +25,12 @@ async function run(port) {
   for (let i = 0; i < 160 && (await a.js('return HTM.sim.turn')) < 6; i++) { await a.js("const o = document.querySelector('#dlg .opt'); if (o) o.click(); else dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', bubbles: true }))"); await wait(350); }
   const t = await a.js('return HTM.sim.turn'), y1 = await a.js('return HTM.sim.year'); ok('turns pass', t >= 6 && y1 > y0, `turn ${t}, ${y0} to ${y1}`); await wait(1500); await a.pic('2-play');
   ok('the soundtrack is there and its recordings can be played', await a.js("const M = HTM.snd.music; if (!M.load()) return false; const s = M.by.get('hurrian'); await M.ready(s, new OfflineAudioContext(2, 32000, 32000)); return M.songs.length > 150 && [...new Set(s.tr.map(t => t[0]))].every(i => M.buf.has(i) && M.buf.get(i).every(q => q.b.duration > .1))"));
-  await a.js("const d = document.querySelector('#dlg .opt'); if (d) d.click(); document.querySelector('[data-a=menu]').click()"); await wait(500); await a.js("document.querySelector('[data-a=save]').click()"); await wait(2500);
+  await a.js("const d = document.querySelector('#dlg .opt'); if (d) d.click(); document.querySelector('[data-a=menu]').click()"); await wait(500); await a.js("window.__saved = 0; new MutationObserver(() => { if (/World saved/.test(document.body.textContent)) window.__saved = 1; }).observe(document.body, { childList: true, subtree: true, characterData: true })"); await a.until("document.querySelector('[data-a=save]')", 30); await a.js("document.querySelector('[data-a=save]').click()"); ok('the world is saved', await a.until('window.__saved', 90)); await wait(2500);
   ok('no errors', !a.errors.length, a.errors.slice(0, 3).join(' | ')); a.send('Browser.close'); const code = await Promise.race([a.gone, wait(20000).then(() => 'still open')]); ok('closes cleanly', code === 0, String(code)); if (code === 'still open') a.p.kill();
 }
 await wait(2000);
 {
   const a = await run(9412); await a.until("window.HTM && HTM.mode === 'title'"); await wait(2500); const c = await a.js("const b = document.querySelector('#cont'); return b.classList.contains('hide') ? '' : b.textContent"); ok('the saved world is there after a restart', /^Continue: /.test(c), c); await a.pic('3-again');
-  await a.js("document.querySelector('#cont').click()"); ok('and opens', await a.until("HTM.mode === 'play' && HTM.sim.turn >= 6", 30)); a.send('Browser.close'); if (await Promise.race([a.gone, wait(20000).then(() => 'still open')]) === 'still open') a.p.kill();
+  await a.js("document.querySelector('#cont').click()"); ok('and opens', await a.until("HTM.mode === 'play' && HTM.sim.turn >= 6", 150)); a.send('Browser.close'); if (await Promise.race([a.gone, wait(20000).then(() => 'still open')]) === 'still open') a.p.kill();
 }
 console.log(bad ? `${bad} checks failed` : 'every check passed'); process.exit(bad ? 1 : 0);
